@@ -1,0 +1,1 @@
+print("ini tanpa git ignore")
